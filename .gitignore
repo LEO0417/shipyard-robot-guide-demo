@@ -1,0 +1,24 @@
+.DS_Store
+node_modules/
+dist/
+.tmp/
+logs/
+.venv/
+.venv-tts/
+.env
+.env.*
+!.env.example
+!**/.env.example
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local/private project material that should not be published.
+AGENTS.md
+PROGRESS.md
+*.pdf
+
+# Generated narration caches can be rebuilt from the demo scripts.
+web-demo/public/narration/*
+!web-demo/public/narration/README.md

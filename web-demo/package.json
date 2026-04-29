@@ -1,0 +1,30 @@
+{
+  "name": "shipyard-robot-guide-demo",
+  "version": "0.1.0",
+  "private": false,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "agent:server": "node scripts/agent-server.mjs",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "tts:mlx:install": "python3 -m venv .venv-tts && .venv-tts/bin/python -m pip install --index-url https://pypi.org/simple --upgrade pip 'setuptools<81' && .venv-tts/bin/python -m pip install --index-url https://pypi.org/simple -U mlx-audio fastapi uvicorn pydantic python-multipart webrtcvad",
+    "tts:mlx:server": "node scripts/start-mlx-tts-server.mjs",
+    "tts:voices": "say -v '?'",
+    "tts:generate": "node scripts/generate-local-tts.mjs",
+    "tts:generate:macos": "CACHE_TTS_PROVIDER=macos node scripts/generate-local-tts.mjs"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^6.0.1",
+    "lucide-react": "^0.468.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "typescript": "^5.3.3",
+    "vite": "^8.0.10"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.45",
+    "@types/react-dom": "^18.2.18"
+  }
+}
